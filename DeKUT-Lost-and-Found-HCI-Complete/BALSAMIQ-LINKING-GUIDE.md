@@ -4,4 +4,4 @@ The BMPR contains all 12 screens. To make the click-through prototype fully inte
 
 Use `prototype-map.md` as the exact map.
 
-Balsamiq's documentation confirms that buttons and other link-capable components can be connected to saved wireframes for click-through prototypes, and that linked wireframes are clickable in Full Screen Presentation Mode. citeturn1search11turn1search12
+Balsamiq's documentation confirms that buttons and other link-capable components can be connected to saved wireframes for click-through prototypes, and that linked wireframes are clickable in Full Screen Presentation Mode. citeturn1search11turn1search12
