@@ -10,6 +10,5 @@ Included
 - `usability-testing/` — test plan and task sheets
 - `iterations/` — iteration log
 - `final/` — final report and presentation outline
-- `prototype-map.md` — screen and scenario map
-
+- `prototype-map.md` — screen and scenarios map.
 
