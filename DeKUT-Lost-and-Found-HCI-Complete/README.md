@@ -1,4 +1,4 @@
-# DeKUT Lost & Found — HCI Mobile App
+DeKUT Lost & Found — HCI Mobile App
 
 This package adapts the structure and wireframe approach of the supplied Balsamiq project into an original DeKUT campus Lost & Found concept.
 
